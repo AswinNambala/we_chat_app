@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:we_chat_app/component/my_dialog_box.dart';
-import 'package:we_chat_app/service/auth/auth_services.dart';
-import 'package:we_chat_app/service/chat/chat_services.dart';
+import 'package:we_chat_app/presentation/widgets/my_dialog_box.dart';
+import 'package:we_chat_app/business/service/auth/auth_services.dart';
+import 'package:we_chat_app/business/service/chat/chat_services.dart';
 
 class BlockedUserPage extends StatelessWidget {
   BlockedUserPage({super.key});

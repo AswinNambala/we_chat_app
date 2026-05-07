@@ -1,13 +1,13 @@
 import 'package:awesome_snackbar_content/awesome_snackbar_content.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
-import 'package:we_chat_app/component/my_button.dart';
-import 'package:we_chat_app/component/my_loading.dart';
-import 'package:we_chat_app/component/my_snack_bar.dart';
-import 'package:we_chat_app/component/my_text_feild.dart';
-import 'package:we_chat_app/page/home_page.dart';
-import 'package:we_chat_app/page/login_page.dart';
-import 'package:we_chat_app/service/auth/auth_services.dart';
+import 'package:we_chat_app/presentation/widgets/my_button.dart';
+import 'package:we_chat_app/presentation/widgets/my_loading.dart';
+import 'package:we_chat_app/presentation/widgets/my_snack_bar.dart';
+import 'package:we_chat_app/presentation/widgets/my_text_feild.dart';
+import 'package:we_chat_app/presentation/page/home_page.dart';
+import 'package:we_chat_app/presentation/page/login_page.dart';
+import 'package:we_chat_app/business/service/auth/auth_services.dart';
 
 class RegisterPage extends StatefulWidget {
   const RegisterPage({super.key});

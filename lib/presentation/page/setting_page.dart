@@ -1,8 +1,8 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:we_chat_app/page/blocked_user_page.dart';
-import 'package:we_chat_app/theme/theme_provider.dart';
+import 'package:we_chat_app/presentation/page/blocked_user_page.dart';
+import 'package:we_chat_app/business/provider/theme_provider.dart';
 
 class SettingPage extends StatelessWidget {
   const SettingPage({super.key});

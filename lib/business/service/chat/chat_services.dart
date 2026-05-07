@@ -1,7 +1,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
-import 'package:we_chat_app/model/message_model.dart';
+import 'package:we_chat_app/data/model/message_model.dart';
 
 class ChatServices extends ChangeNotifier {
   final FirebaseFirestore firestore = FirebaseFirestore.instance;

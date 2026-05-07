@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:we_chat_app/page/home_page.dart';
-import 'package:we_chat_app/page/setting_page.dart';
-import 'package:we_chat_app/service/auth/auth_services.dart';
+import 'package:we_chat_app/presentation/page/home_page.dart';
+import 'package:we_chat_app/presentation/page/setting_page.dart';
+import 'package:we_chat_app/business/service/auth/auth_services.dart';
 
 class MyDrawer extends StatelessWidget {
   const MyDrawer({super.key});

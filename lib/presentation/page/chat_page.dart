@@ -2,13 +2,13 @@ import 'package:awesome_snackbar_content/awesome_snackbar_content.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:we_chat_app/component/my_dialog_box.dart';
-import 'package:we_chat_app/component/my_loading.dart';
-import 'package:we_chat_app/component/my_snack_bar.dart';
-import 'package:we_chat_app/component/my_text_feild.dart';
-import 'package:we_chat_app/page/home_page.dart';
-import 'package:we_chat_app/service/auth/auth_services.dart';
-import 'package:we_chat_app/service/chat/chat_services.dart';
+import 'package:we_chat_app/presentation/widgets/my_dialog_box.dart';
+import 'package:we_chat_app/presentation/widgets/my_loading.dart';
+import 'package:we_chat_app/presentation/widgets/my_snack_bar.dart';
+import 'package:we_chat_app/presentation/widgets/my_text_feild.dart';
+import 'package:we_chat_app/presentation/page/home_page.dart';
+import 'package:we_chat_app/business/service/auth/auth_services.dart';
+import 'package:we_chat_app/business/service/chat/chat_services.dart';
 
 class ChatPage extends StatelessWidget {
   final String userEmail;

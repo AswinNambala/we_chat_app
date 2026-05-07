@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:we_chat_app/theme/color_theme.dart';
+import 'package:we_chat_app/presentation/theme/color_theme.dart';
 
 class ThemeProvider extends ChangeNotifier {
   ThemeData _themeData = lightMode;

@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:we_chat_app/component/my_drawer.dart';
-import 'package:we_chat_app/component/my_loading.dart';
-import 'package:we_chat_app/component/my_text_feild.dart';
-import 'package:we_chat_app/page/chat_page.dart';
-import 'package:we_chat_app/service/auth/auth_services.dart';
-import 'package:we_chat_app/service/chat/chat_services.dart';
+import 'package:we_chat_app/presentation/widgets/my_drawer.dart';
+import 'package:we_chat_app/presentation/widgets/my_loading.dart';
+import 'package:we_chat_app/presentation/widgets/my_text_feild.dart';
+import 'package:we_chat_app/presentation/page/chat_page.dart';
+import 'package:we_chat_app/business/service/auth/auth_services.dart';
+import 'package:we_chat_app/business/service/chat/chat_services.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});

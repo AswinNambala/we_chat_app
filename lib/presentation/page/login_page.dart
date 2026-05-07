@@ -1,11 +1,11 @@
 import 'package:awesome_snackbar_content/awesome_snackbar_content.dart';
 import 'package:flutter/material.dart';
-import 'package:we_chat_app/component/my_button.dart';
-import 'package:we_chat_app/component/my_loading.dart';
-import 'package:we_chat_app/component/my_snack_bar.dart';
-import 'package:we_chat_app/component/my_text_feild.dart';
-import 'package:we_chat_app/page/register_page.dart';
-import 'package:we_chat_app/service/auth/auth_services.dart';
+import 'package:we_chat_app/presentation/widgets/my_button.dart';
+import 'package:we_chat_app/presentation/widgets/my_loading.dart';
+import 'package:we_chat_app/presentation/widgets/my_snack_bar.dart';
+import 'package:we_chat_app/presentation/widgets/my_text_feild.dart';
+import 'package:we_chat_app/presentation/page/register_page.dart';
+import 'package:we_chat_app/business/service/auth/auth_services.dart';
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
