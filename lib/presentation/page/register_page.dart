@@ -1,3 +1,4 @@
+import 'dart:developer';
 import 'package:awesome_snackbar_content/awesome_snackbar_content.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -29,9 +30,11 @@ class _RegisterPageState extends State<RegisterPage> {
             emailCtrl.text.trim(), passwordCtrl.text.trim());
         // ignore: use_build_context_synchronously
         showLoading(context);
+        log('register of account completed');
         Navigator.pushReplacement(
             // ignore: use_build_context_synchronously
-            context, MaterialPageRoute(builder: (ctx) => const HomePage()));
+            context,
+            MaterialPageRoute(builder: (ctx) => const HomePage()));
       } else {
         showAwesomeSnackBar(context,
             title: 'Password not Matching',

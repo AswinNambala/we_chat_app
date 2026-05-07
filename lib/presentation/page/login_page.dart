@@ -1,3 +1,5 @@
+import 'dart:developer';
+
 import 'package:awesome_snackbar_content/awesome_snackbar_content.dart';
 import 'package:flutter/material.dart';
 import 'package:we_chat_app/presentation/widgets/my_button.dart';
@@ -25,7 +27,7 @@ class _LoginPageState extends State<LoginPage> {
           emailCtrl.text.trim(), passwordCtrl.text.trim());
       // ignore: use_build_context_synchronously
       showLoading(context);
-
+      log('login completed');
       // ignore: use_build_context_synchronously
       Navigator.pop(context);
     } catch (e) {

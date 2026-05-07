@@ -1,3 +1,5 @@
+import 'dart:developer';
+
 import 'package:flutter/material.dart';
 import 'package:we_chat_app/presentation/page/home_page.dart';
 import 'package:we_chat_app/presentation/page/setting_page.dart';
@@ -8,6 +10,7 @@ class MyDrawer extends StatelessWidget {
   void signOut() {
     final auth = AuthService();
     auth.signOutAccount();
+    log('Sign out completed');
   }
 
   @override
@@ -22,7 +25,7 @@ class MyDrawer extends StatelessWidget {
             Column(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                 const SizedBox(
+                const SizedBox(
                   height: 40,
                 ),
                 Icon(
@@ -36,10 +39,8 @@ class MyDrawer extends StatelessWidget {
                 Card(
                     child: GestureDetector(
                   onTap: () {
-                    Navigator.pushReplacement(
-                        context,
-                        MaterialPageRoute(
-                            builder: (ctx) => const HomePage()));
+                    Navigator.pushReplacement(context,
+                        MaterialPageRoute(builder: (ctx) => const HomePage()));
                   },
                   child: ListTile(
                     leading: Icon(
